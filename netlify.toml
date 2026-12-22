@@ -3,7 +3,7 @@
   command = "bash .netlify/build.sh"
 
 [build.environment]
-  RUBY_VERSION = "3.2.11"
+  RUBY_VERSION = "4.0.10"
   HOMEBREW_BUNDLE_FILE = ".netlify/Brewfile"
 
 [context.master]
