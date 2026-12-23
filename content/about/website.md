@@ -28,7 +28,7 @@ title: About the EasyRPG Homepage
 
 ## Technologies used
 
-- Nanoc static site generator - <https://nanoc.app>
+- Nanoc static site generator - <https://nanoc.denisdefreyne.com>
 - kramdown markdown superset converter - <https://kramdown.gettalong.org/>
 - Sass - <https://sass-lang.com>
 

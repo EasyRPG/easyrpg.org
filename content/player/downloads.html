@@ -3,14 +3,14 @@ title: EasyRPG Player
 menu_weight: 3
 ---
 <% # The following variables can be quite handy ;)
-	ver="0.8.1.1"
-	oldver="0.8.1"
+	ver="0.8.2"
+	oldver="0.8.1.1"
 
-	ver_lcf="0.8.1"
-	oldver_lcf="0.8"
+	ver_lcf="0.8.2"
+	oldver_lcf="0.8.1"
 
-	reldate="2025-06-01"
-	codename="Stun - Patch 1"
+	reldate="2026-12-23"
+	codename="Haste"
 
 	relyear, relmonth, relday=reldate.split("-")
 	verdash=ver.gsub(".", "-")
@@ -66,7 +66,10 @@ menu_weight: 3
 					These are provided by us on the Open Build Service.
 				</p>
 				<p>
-					<a id="flatpak-link" href="https://flathub.org/apps/details/org.easyrpg.player">Flatpak Linux packages</a>
+					<a id="flatpak-link" href="https://flathub.org/en/apps/org.easyrpg.player">Flatpak Linux packages</a> (<a href="https://easyrpg.org/downloads/player/<%= ver %>/easyrpg-player-<%= ver %>-android.apk">Locally hosted, amd64</a>)
+				</p>
+				<p>
+					<a id="appimage-link" href="https://easyrpg.org/downloads/player/<%= ver %>/easyrpg-player-<%= ver %>-anylinux-x86_64.AppImage">AppImage (amd64)</a>
 				</p>
 				<p>
 					<a id="snap-link" href="https://snapcraft.io/easyrpg-player">Snapcraft Linux packages</a>
@@ -156,7 +159,7 @@ menu_weight: 3
 			<div id="release-other">
 				<h4>Externally hosted packages</h4>
 				<p>
-					<a href="https://repo.openpandora.org/?page=detail&amp;app=easyrpgplayer_ptitseb">Open Pandora (.pnd)</a>
+					<a href="https://repo.openpandora.org/?page=detail&amp;app=easyrpgplayer_ptitseb">Open Pandora (.pnd)</a> (0.7)
 					<br>
 					Maintained by ptitSeb in the OpenPandora repository.
 				</p>
@@ -235,6 +238,9 @@ menu_weight: 3
 				<h4>GNU/Linux</h4>
 				<p>
 					<a href="https://ci.easyrpg.org/downloads/flatpak/EasyRPG-Player.flatpak">Flatpak (amd64)</a> (recommended)
+				</p>
+				<p>
+					<a href="https://ci.easyrpg.org/downloads/appimage/EasyRPG_Player-anylinux-x86_64.AppImage">AppImage (amd64)</a>
 				</p>
 				<p>
 					<a href="https://ci.easyrpg.org/downloads/linux/easyrpg-player-static.tar.gz">Linux amd64 executable</a>

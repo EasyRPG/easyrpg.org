@@ -41,6 +41,7 @@ checks:
     #   exclude: ['^http://example.com$']
     exclude:
       - '^https?://docs\.github\.com/?'
+      - '^https?://github\.com/join'
       - '^https?://twitter\.com/?'
       - '^https?://(www\.)?facebook\.com/?'
       - '^https?://(.*?\.)?instagram\.com/?'
